@@ -1,2 +1,47 @@
-# parser_JS_website
-Dynamic JS Website Parser with Selenium A Selenium-based scraper for dynamic JavaScript-driven websites. Handles user-agent rotation and other anti-bot measures to reliably extract required product attributes. Scraped data is processed and saved in Excel, JSON, and CSV formats for easy use. 
+# Wildberries Product Scraper (Selenium)
+
+##  Description
+Python-based web scraper for collecting product data from a dynamic e-commerce website (Wildberries).
+
+The scraper uses **Selenium WebDriver** to handle JavaScript-rendered content, perform infinite scrolling, wait for elements, and bypass basic anti-bot mechanisms.
+
+Collected data is exported to multiple formats for further processing.
+
+---
+
+## Technologies
+- Python 3.10+
+- Selenium
+- WebDriver Manager
+- OpenPyXL
+- CSV / JSON
+- Logging
+
+---
+
+## Data Collected
+- Product name
+- Discount
+- Price
+- Brand
+- Rating
+- Product link
+
+---
+
+##  Features
+- JavaScript-rendered pages support
+- Infinite scroll implementation
+- Explicit waits (WebDriverWait)
+- Error handling and logging
+- Data export to **Excel**, **CSV**, and **JSON**
+- Headless browser mode
+- Desktop notifications on completion
+
+---
+
+##  How to Run
+
+```bash
+pip install -r requirements.txt
+python main.py
