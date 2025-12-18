@@ -45,3 +45,4 @@ Collected data is exported to multiple formats for further processing.
 ```bash
 pip install -r requirements.txt
 python main.py
+
