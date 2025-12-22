@@ -8,6 +8,7 @@ The scraper uses **Selenium WebDriver** to handle JavaScript-rendered content, p
 Collected data is exported to multiple formats for further processing.
 
 ---
+(Data in Russian language)
 
 ## Technologies
 - Python 3.10+
@@ -45,4 +46,5 @@ Collected data is exported to multiple formats for further processing.
 ```bash
 pip install -r requirements.txt
 python main.py
+
 
