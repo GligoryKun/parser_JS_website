@@ -39,6 +39,10 @@ Collected data is exported to multiple formats for further processing.
 - Headless browser mode
 - Desktop notifications on completion
 
+![SCREENSHOT](csv_data.png)
+![SCREENSHOT](excel_data.png)
+![SCREENSHOT](json_data.png)
+
 ---
 
 ##  How to Run
@@ -46,5 +50,6 @@ Collected data is exported to multiple formats for further processing.
 ```bash
 pip install -r requirements.txt
 python main.py
+
 
 
